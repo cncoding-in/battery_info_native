@@ -1,0 +1,25 @@
+name: battery_info_native
+description: A lightweight Flutter plugin to fetch Android battery information natively.
+version: 1.0.0
+author: Chandan Kumar Nath <cnath2995@gmail.com>
+homepage: https://github.com/your-username/battery_info_native
+repository: https://github.com/your-username/battery_info_native
+environment:
+  sdk: ">=2.19.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.2
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.battery_info_native
+        pluginClass: BatteryInfoNativePlugin
